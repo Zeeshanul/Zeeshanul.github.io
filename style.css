@@ -33,7 +33,7 @@ section.hero { padding-top: clamp(48px, 7vw, 96px); display: grid; grid-template
 .button.quiet { background: none; color: var(--text); box-shadow: inset 0 0 0 1px #59605f; }
 .button.quiet:hover { box-shadow: inset 0 0 0 1px var(--text); }
 
-section.facts { padding-top: clamp(56px, 7vw, 88px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 32px; }
+section.facts { padding-top: clamp(56px, 7vw, 88px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; }
 .facts p { border-top: 1px solid var(--line); padding-top: 18px; color: var(--soft); font-size: 16px; }
 .facts b { display: block; color: var(--text); font-weight: 500; font-size: 30px; letter-spacing: -.025em; line-height: 1.3; }
 
@@ -108,7 +108,7 @@ footer .button.quiet:hover { background: none; box-shadow: inset 0 0 0 2px #1014
 footer :focus-visible { outline-color: #101414; }
 
 @media (max-width: 960px) {
-  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+
   .panels, .learning, .story, .head, footer .wrap { grid-template-columns: minmax(0, 1fr); }
   section.hero { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 32px; }
   .panels h3 { margin-top: 28px; }
