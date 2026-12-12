@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -55,6 +55,11 @@
       <li><b>Webhook</b><span>The result arrives and its signature is verified</span><small>NestJS</small></li>
       <li><b>Invoice</b><span>Payment and invoice status update in real time</span><small>NestJS, SQL</small></li>
     </ol>
+    <ul>
+      <li><b>Second confirmation</b>A direct status check backs up the webhook, in case a notification is late or missing.</li>
+      <li><b>Abandoned payments</b>Payment sessions expire, and a delay queue closes the ones nobody completes.</li>
+      <li><b>Integration tests</b>I built the test setup for event flows and wrote the guide so the team could add more.</li>
+    </ul>
   </article>
 
   <div class="panels">
@@ -80,11 +85,14 @@
     </article>
   </div>
 
-  <div class="early">
+  <div class="early six">
     <h3>Also at Rewaa</h3>
+    <p><b>Customer vouchers</b>Designed and built store credit from technical design to checkout and reports, with balances updated atomically in the database.</p>
     <p><b>Offline point of sale</b>Tills keep selling when the connection drops, using Dexie and IndexedDB in Angular.</p>
     <p><b>API performance</b>Cut 95th percentile latency from 3 s to under 1 s by tracing bottlenecks in Datadog.</p>
     <p><b>Event-driven sync</b>Designed the events that keep the sales and inventory services consistent.</p>
+    <p><b>Production debugging</b>Trace failures across services to their root cause, such as replication lag, stale caches and timeouts.</p>
+    <p><b>Helping the team</b>Review code, pair on difficult bugs and help newer engineers work through their designs.</p>
   </div>
 </section>
 
