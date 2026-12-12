@@ -4,186 +4,126 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zeeshan Ul Haq, full-stack engineer</title>
-<meta name="description" content="Zeeshan Ul Haq is a full-stack engineer in Islamabad, Pakistan. He works on point of sale software at Rewaa with Angular, NestJS and AWS.">
-<meta name="theme-color" content="#ffb3c7">
+<meta name="description" content="Zeeshan Ul Haq is a full-stack engineer working on point of sale systems at Rewaa with Angular, NestJS and AWS.">
+<meta name="theme-color" content="#121414">
 <link rel="canonical" href="https://zeeshanul.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zeeshanul.github.io/">
 <meta property="og:title" content="Zeeshan Ul Haq, full-stack engineer">
-<meta property="og:description" content="Point of sale software that keeps selling when the internet drops. Try the till.">
+<meta property="og:description" content="Retail systems that stay fast, stay up and work offline. Angular, NestJS and AWS.">
 <meta property="og:image" content="https://zeeshanul.github.io/images/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Martian+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="band top">
+<header class="wrap top">
   <a class="name" href="#main">Zeeshan Ul Haq</a>
-  <nav aria-label="Sections">
-    <a href="#work">Work</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <nav aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main id="main">
-<section class="band hero">
+<section class="wrap hero">
   <div class="intro">
-    <h1>I build tills that keep selling when the internet drops</h1>
-    <p>I’m Zeeshan, a full-stack engineer in Islamabad. I work remotely on point of sale software at Rewaa, a retail platform in Saudi Arabia, mostly in Angular, NestJS and AWS.</p>
-    <p class="actions"><a class="button" href="#work">See my work</a><a href="https://www.linkedin.com/in/zeeshanul/">LinkedIn</a><a href="https://github.com/Zeeshanul">GitHub</a></p>
+    <h1>I build retail systems that stay fast, stay up and work offline.</h1>
+    <p>Full-stack engineer with six years of experience across Angular, NestJS, Django and AWS. Currently building point of sale software at Rewaa, a retail platform in Saudi Arabia.</p>
+    <p class="actions"><a class="button" href="#work">View my work</a><a class="button quiet" href="https://www.linkedin.com/in/zeeshanul/">LinkedIn</a><a class="button quiet" href="https://github.com/Zeeshanul">GitHub</a></p>
   </div>
+  <img class="portrait" src="images/zeeshan.jpg" width="460" height="460" alt="Portrait of Zeeshan Ul Haq">
+</section>
 
-  <div class="demo">
-    <div class="till" role="group" aria-label="Demo till">
-      <div class="screen">
-        <div class="bar">
-          <span id="net-label">No internet</span>
-          <button id="net" class="switch" type="button" role="switch" aria-checked="false" aria-label="Internet connection"><i></i></button>
-        </div>
-        <div class="goods" id="goods"></div>
-        <div class="pay">
-          <p><span id="count">No items yet</span><b id="total">0 SAR</b></p>
-          <button id="charge" type="button">Charge</button>
-        </div>
-      </div>
-      <div class="slot" aria-hidden="true"></div>
+<section class="wrap facts" aria-label="At a glance">
+  <p><b>6 years</b>building production software</p>
+  <p><b>1,000+</b>pull requests merged at Rewaa</p>
+  <p><b>480+</b>teammates’ pull requests reviewed</p>
+  <p><b>3 countries</b>Saudi Arabia, Indonesia, Pakistan</p>
+</section>
+
+<section class="wrap" id="work">
+  <div class="head"><h2>Selected work at Rewaa</h2><p>Shops depend on this software all day, so the hard part is changing it while they’re using it.</p></div>
+
+  <article class="case">
+    <div class="story">
+      <h3>Point of sale that survives an outage</h3>
+      <p>I built the offline mode of the till, so a shop can keep serving customers when its connection drops. I also designed the events that keep the sales and inventory services consistent with each other.</p>
     </div>
-    <ol class="paper" id="paper" aria-label="Receipts"></ol>
-    <p class="status" id="status" role="status">2 sales are saved on this till. Turn the internet on to send them.</p>
+    <ol class="flow" aria-label="How a sale travels through the system">
+      <li><b>Till</b><span>The cashier completes a sale</span><small>Angular</small></li>
+      <li class="gap"><b>Local store</b><span>Holds sales until the connection returns</span><small>Dexie, IndexedDB</small></li>
+      <li><b>Sales service</b><span>Records the invoice and payment</span><small>NestJS, SQL</small></li>
+      <li><b>Events</b><span>Announce what changed</span><small>SNS, SQS</small></li>
+      <li><b>Inventory service</b><span>Brings stock up to date</span><small>Event consumer</small></li>
+    </ol>
+  </article>
+
+  <div class="panels">
+    <article>
+      <p class="result"><s>30 s</s><span class="sr"> down to </span><b>&lt;3 s</b></p>
+      <p class="label">to create a till layout</p>
+      <h3>Layouts migration</h3>
+      <p>Led the move of 22,000+ till layouts to a new module, end to end, with no downtime.</p>
+      <small>Angular, NestJS, SQL</small>
+    </article>
+    <article>
+      <p class="result"><s>3 s</s><span class="sr"> down to </span><b>&lt;1 s</b></p>
+      <p class="label">95th percentile API latency</p>
+      <h3>API performance</h3>
+      <p>Traced slow requests in Datadog, found the bottlenecks and removed them.</p>
+      <small>Datadog, NestJS</small>
+    </article>
+    <article>
+      <p class="result"><b>12,000+</b></p>
+      <p class="label">users moved with no downtime</p>
+      <h3>Cash management rewrite</h3>
+      <p>Led the rewrite of how shops open, count and close registers, replacing legacy Lambda code.</p>
+      <small>NestJS, AWS Lambda</small>
+    </article>
   </div>
 </section>
 
-<section class="band work" id="work">
-  <div class="lead">
-    <h2>What I’ve done at Rewaa</h2>
-    <p>Shops run their day on this software, so most of my work is replacing parts of it while people are using them.</p>
-  </div>
-
-  <article class="feature">
-    <div>
-      <h3>Till layouts, rebuilt and moved over</h3>
-      <p>A layout decides which products a cashier sees and where. I led the move of more than 22,000 of them to a new module, with no downtime. Creating one used to take over 30 seconds.</p>
-      <p class="tech">Angular, NestJS, SQL migrations</p>
-    </div>
-    <figure>
-      <figcaption>Time to create a layout</figcaption>
-      <div class="measure"><span>Before</span><i style="width:100%"></i><b>over 30 s</b></div>
-      <div class="measure now"><span>After</span><i style="width:10%"></i><b>under 3 s</b></div>
-    </figure>
-  </article>
-
-  <article class="feature">
-    <div>
-      <h3>Slow APIs, found and fixed</h3>
-      <p>I used Datadog to trace where requests were spending their time, then removed the bottlenecks.</p>
-      <p class="tech">Datadog, NestJS, query tuning</p>
-    </div>
-    <figure>
-      <figcaption>95th percentile response time</figcaption>
-      <div class="measure"><span>Before</span><i style="width:100%"></i><b>3 s</b></div>
-      <div class="measure now"><span>After</span><i style="width:33%"></i><b>under 1 s</b></div>
-    </figure>
-  </article>
-
-  <div class="trio">
-    <article>
-      <h3>Selling offline</h3>
-      <p>Built the offline mode of the till. Sales are stored in the browser during an outage, so a shop can carry on serving.</p>
-      <p class="tech">Angular, Dexie, IndexedDB</p>
-    </article>
-    <article>
-      <h3>Cash management, rewritten</h3>
-      <p>Led the rewrite of how shops open, count and close their registers, and moved over 12,000 users to it with no downtime.</p>
-      <p class="tech">AWS Lambda to NestJS</p>
-    </article>
-    <article>
-      <h3>Stock and sales in step</h3>
-      <p>Designed the events that keep the inventory and sales services in agreement as things change in either one.</p>
-      <p class="tech">Event-driven services, SQS, SNS</p>
-    </article>
-  </div>
-
-  <p class="tally"><b>1,000+</b> <span>pull requests merged at Rewaa since January 2023, across the web app, the services behind it and the infrastructure.</span></p>
-</section>
-
-<section class="band experience" id="experience">
-  <h2>Experience</h2>
-  <ol>
-    <li>
-      <p class="when">Jan 2023 to now</p>
-      <div><h3>Software Engineer, Full Stack</h3><p class="where">Rewaa, Saudi Arabia (remote)</p></div>
-      <p>Point of sale, cash management and payments, from the Angular app to the services on AWS. Tested with Jest, WireMock and Playwright.</p>
-    </li>
-    <li>
-      <p class="when">Feb to Dec 2022</p>
-      <div><h3>Back-End Engineer</h3><p class="where">GudangAda, Indonesia (remote)</p></div>
-      <p>Automated identity card checks with AWS Textract, which cut the support team’s manual review work by 85%. Also matched map addresses to government records and added a new payment method, in Django.</p>
-    </li>
-    <li>
-      <p class="when">Oct 2020 to Oct 2021</p>
-      <div><h3>Software Engineer</h3><p class="where">TKXEL, Lahore</p></div>
-      <p>Built a truck booking web app in Django, fixed its slow database queries and added PDF exports.</p>
-    </li>
-    <li>
-      <p class="when">2016 to 2020</p>
-      <div><h3>BS Computer Engineering</h3><p class="where">Ghulam Ishaq Khan Institute, Topi</p></div>
-    </li>
+<section class="wrap" id="experience">
+  <div class="head"><h2>Experience</h2></div>
+  <ol class="jobs">
+    <li><p class="when">2023 to now</p><div><h3>Rewaa</h3><p>Software Engineer, Full Stack<br>Saudi Arabia, remote</p></div><p>Point of sale, cash management and payments, from the Angular app to the services behind it on AWS. Covered by Jest, WireMock and Playwright tests.</p></li>
+    <li><p class="when">2022</p><div><h3>GudangAda</h3><p>Back-End Engineer<br>Indonesia, remote</p></div><p>Automated business verification by reading identity cards with AWS Textract, cutting the support team’s review workload by 85%. Matched geocoded addresses to government records and added a new payment method, all in Django.</p></li>
+    <li><p class="when">2020 to 2021</p><div><h3>TKXEL</h3><p>Software Engineer<br>Lahore, Pakistan</p></div><p>Built a truck booking and logistics web app in Django, removed N+1 queries and generated PDF documents for customers.</p></li>
+    <li><p class="when">2016 to 2020</p><div><h3>GIK Institute</h3><p>BS Computer Engineering<br>Topi, Pakistan</p></div></li>
   </ol>
 </section>
 
-<section class="band projects" id="projects">
-  <h2>Things I make on my own time</h2>
-  <div class="grid">
-    <article class="farm">
-      <a href="https://zeeshanul.github.io/ayun-harvest-hub/"><img src="images/ayun.jpg" width="1200" height="750" loading="lazy" alt="The Ayun Harvest Hub website, with a photo of green fields under the mountains of Chitral"></a>
-      <h3><a href="https://zeeshanul.github.io/ayun-harvest-hub/">Ayun Harvest Hub</a></h3>
-      <p>A website for a farm in Chitral that grows strawberry plants and vegetables. The first draft is online. Plain HTML, CSS and JavaScript, with no build step.</p>
-    </article>
-    <div class="side">
-      <article>
-        <h3>Shop Manager</h3>
-        <p>An offline Windows app for a small shop: stock, sales, customer credit and zakat. All the data stays on the shop’s own computer. In development, with Electron, React, TypeScript and SQLite.</p>
-      </article>
-      <article>
-        <h3><a href="https://github.com/Zeeshanul/full-stack-app">AWS deployment pipeline</a></h3>
-        <p>An Angular and NestJS app I use to practise infrastructure. Docker images are built and released to ECS through CodePipeline, all defined in AWS CDK.</p>
-      </article>
-      <article>
-        <h3><a href="https://github.com/Zeeshanul/MobileNet_Transfer_Learning">Parking space classifier</a></h3>
-        <p>MobileNet retrained in TensorFlow on photos of parking spaces, reaching 96% accuracy on the test set. From 2020.</p>
-      </article>
+<section class="wrap" id="projects">
+  <div class="head"><h2>Personal projects</h2></div>
+  <div class="projects">
+    <a class="shot" href="https://zeeshanul.github.io/ayun-harvest-hub/"><img src="images/ayun.jpg" width="1200" height="750" loading="lazy" alt="Ayun Harvest Hub website over a photo of the Chitral valley"></a>
+    <div class="list">
+      <article><h3><a href="https://zeeshanul.github.io/ayun-harvest-hub/">Ayun Harvest Hub</a></h3><p>Website for a farm in Chitral that grows strawberry plants and vegetables. First draft online.</p><small>HTML, CSS, JavaScript</small></article>
+      <article><h3><a href="https://github.com/Zeeshanul/full-stack-app">AWS deployment pipeline</a></h3><p>Containers built and released to ECS through CodePipeline, with the infrastructure written as code.</p><small>AWS CDK, Docker, NestJS, Angular</small></article>
+      <article><h3>Shop Manager</h3><p>Offline desktop app for a small shop’s stock, sales, credit and zakat. In development.</p><small>Electron, React, TypeScript, SQLite</small></article>
     </div>
   </div>
 </section>
 
-<section class="band tools">
-  <h2>What I work with</h2>
+<section class="wrap">
+  <div class="head"><h2>Skills</h2></div>
   <dl>
     <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python</dd></div>
-    <div><dt>Web apps</dt><dd>Angular</dd></div>
-    <div><dt>Services</dt><dd>NestJS, Django, Django REST Framework</dd></div>
-    <div><dt>Data</dt><dd>PostgreSQL, MySQL, IndexedDB</dd></div>
-    <div><dt>AWS</dt><dd>ECS, Lambda, SQS, SNS, CDK, CodePipeline, Textract</dd></div>
-    <div><dt>Quality</dt><dd>Jest, Playwright, Pytest, Datadog, Docker</dd></div>
+    <div><dt>Frontend</dt><dd>Angular, IndexedDB</dd></div>
+    <div><dt>Backend</dt><dd>NestJS, Django, Django REST Framework</dd></div>
+    <div><dt>Databases</dt><dd>PostgreSQL, MySQL</dd></div>
+    <div><dt>Cloud</dt><dd>AWS ECS, Lambda, SQS, SNS, CDK, CodePipeline, Docker</dd></div>
+    <div><dt>Quality</dt><dd>Jest, Playwright, Pytest, Datadog</dd></div>
   </dl>
 </section>
 </main>
 
-<footer class="band contact" id="contact">
-  <img src="images/zeeshan.jpg" width="460" height="460" loading="lazy" alt="Zeeshan Ul Haq at a café table">
-  <div>
-    <h2>Working on something that can’t go down?</h2>
-    <p>Send me a message on LinkedIn. I’m in Islamabad (UTC+5) and have worked remotely with teams in Saudi Arabia and Indonesia.</p>
-    <p class="actions"><a class="button" href="https://www.linkedin.com/in/zeeshanul/">Message me on LinkedIn</a><a href="https://github.com/Zeeshanul">GitHub</a></p>
-  </div>
-</footer>
-<script src="till.js"></script>
+<footer id="contact"><div class="wrap">
+  <h2>Let’s talk.</h2>
+  <div><p>I’m based in Islamabad (UTC+5) and have worked with remote teams since 2022.</p>
+  <p class="actions"><a class="button" href="https://www.linkedin.com/in/zeeshanul/">Message me on LinkedIn</a><a class="button quiet" href="https://github.com/Zeeshanul">GitHub</a></p></div>
+</div></footer>
 </body>
 </html>
