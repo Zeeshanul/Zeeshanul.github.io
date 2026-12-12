@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zeeshan Ul Haq, full-stack engineer</title>
-<meta name="description" content="Zeeshan Ul Haq is a full-stack engineer and AWS Certified Solutions Architect who designs and builds scalable distributed systems with NestJS, Angular and AWS.">
+<title>Zeeshan Ul Haq, software engineer</title>
+<meta name="description" content="Zeeshan Ul Haq is a software engineer and AWS Certified Solutions Architect who designs and builds scalable distributed systems with NestJS, Angular and AWS.">
 <meta name="theme-color" content="#121414">
 <link rel="canonical" href="https://zeeshanul.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zeeshanul.github.io/">
-<meta property="og:title" content="Zeeshan Ul Haq, full-stack engineer">
-<meta property="og:description" content="Scalable distributed systems on AWS. Event-driven services, performance and zero-downtime migrations.">
-<meta property="og:image" content="https://zeeshanul.github.io/images/share.png?v=5">
+<meta property="og:title" content="Zeeshan Ul Haq, software engineer">
+<meta property="og:description" content="Scalable distributed systems on AWS. Backend engineering, distributed systems and cloud infrastructure.">
+<meta property="og:image" content="https://zeeshanul.github.io/images/share.png?v=6">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/icon.svg?v=2" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,7 +30,7 @@
 <section class="wrap hero">
   <div class="intro">
     <h1>I design and build scalable distributed systems on AWS.</h1>
-    <p>Full-stack engineer and AWS Certified Solutions Architect with six years of experience in event-driven services, performance and zero-downtime migrations. Currently at Rewaa, a retail platform in Saudi Arabia.</p>
+    <p>Software engineer and AWS Certified Solutions Architect with six years of experience across backend engineering, distributed systems and cloud infrastructure. Currently at Rewaa, a retail platform in Saudi Arabia.</p>
     <p class="actions"><a class="button" href="#work">View my work</a><a class="button quiet" href="https://www.linkedin.com/in/zeeshanul/">LinkedIn</a><a class="button quiet" href="https://github.com/Zeeshanul">GitHub</a></p>
   </div>
   <img class="portrait" src="images/portrait.jpg" width="500" height="500" alt="Portrait of Zeeshan Ul Haq">
@@ -44,6 +44,26 @@
 <section class="wrap" id="work">
   <div class="head"><h2>Selected work at Rewaa</h2><p>Shops depend on this software all day, so the hard part is changing it while they’re using it.</p></div>
 
+  <article class="case">
+    <div class="story">
+      <div>
+        <p class="result"><b>12,000+</b></p>
+        <p class="label">users migrated with no downtime</p>
+      </div>
+      <div>
+        <h3>Cash management, rewritten and migrated</h3>
+        <p>Led the rewrite of registers, shifts and reports from legacy JavaScript on AWS Lambda to NestJS. Customers then moved over in batches, starting small, while changes in the new system synced back to the old one.</p>
+        <small>NestJS, AWS Lambda, SQL, DynamoDB</small>
+      </div>
+    </div>
+    <ul class="quad">
+      <li><b>Isolated</b>Each customer moved in a separate job, so a failure stayed with that customer.</li>
+      <li><b>Checked</b>Unsafe data, such as two open shifts on one register, stopped the job.</li>
+      <li><b>Resumable</b>Progress was saved along the way, so a job could continue where it stopped.</li>
+      <li><b>Verified</b>Record counts were compared at the end. Failed customers were cleaned up and moved again.</li>
+    </ul>
+  </article>
+
   <div class="panels">
     <article>
       <p class="result"><s>30 s</s><span class="sr"> down to </span><b>&lt;3 s</b></p>
@@ -56,28 +76,17 @@
       <small>Angular, NestJS, SQL</small>
     </article>
     <article>
-      <p class="result"><b>12,000+</b></p>
-      <p class="label">users migrated with no downtime</p>
-      <h3>Cash management, rewritten</h3>
+      <p class="result"><b>MyFatoorah</b></p>
+      <p class="label">payment gateway integration</p>
+      <h3>Payments, confirmed automatically</h3>
       <ul>
-        <li><b>Rewrite</b>Led the move from legacy JavaScript on AWS Lambda to NestJS, covering registers, shifts and reports.</li>
-        <li><b>Migration</b>Started with small groups, checked the data, then moved customers in larger batches.</li>
+        <li><b>Webhooks</b>Verified notifications update the invoice, with a direct status check as backup.</li>
+        <li><b>Expiry</b>Sessions time out, and a delay queue closes payments nobody completes.</li>
+        <li><b>Testing</b>Built the team’s setup for testing event flows, and wrote the guide.</li>
       </ul>
-      <small>NestJS, AWS Lambda, SQL</small>
+      <small>Angular, NestJS, SQS</small>
     </article>
   </div>
-
-  <article class="case">
-    <div class="story">
-      <h3>MyFatoorah payments</h3>
-      <p>Integrated the MyFatoorah payment gateway across the Angular app and the NestJS services, from setting up a merchant to confirming each payment. When a customer pays, the invoice updates itself.</p>
-    </div>
-    <ul>
-      <li><b>Second confirmation</b>A direct status check backs up the webhook, in case a notification is late or missing.</li>
-      <li><b>Abandoned payments</b>Payment sessions expire, and a delay queue closes the ones nobody completes.</li>
-      <li><b>Integration tests</b>I built the test setup for event flows and wrote the guide so the team could add more.</li>
-    </ul>
-  </article>
 
   <div class="early six">
     <h3>Also at Rewaa</h3>
@@ -132,11 +141,22 @@
       <li><b>Migrate</b><span>Updates the database before any new code runs</span><small>CodeBuild, RDS MySQL</small></li>
       <li><b>Deploy</b><span>Releases the new containers</span><small>ECS Fargate</small></li>
     </ol>
-    <ul>
-      <li><b>1 to 4 containers</b>scaling on CPU and memory use</li>
-      <li><b>Health checks</b>at the load balancer and in each container</li>
-      <li><b>Credentials</b>kept in Parameter Store, outside the code</li>
-    </ul>
+    <figure class="system">
+      <figcaption>What it runs on</figcaption>
+      <div class="vpc">
+        <p class="zone">VPC across two availability zones</p>
+        <div class="nodes">
+          <p><b>Load balancer</b>Sends traffic only to containers that pass health checks<small>ALB</small></p>
+          <p><b>API containers</b>1 to 4, scaling on CPU and memory<small>NestJS on ECS Fargate</small></p>
+          <p><b>Database</b>Stores the application’s data<small>RDS MySQL</small></p>
+        </div>
+      </div>
+      <div class="support">
+        <p><b>ECR</b>Docker images</p>
+        <p><b>Parameter Store</b>Database credentials</p>
+        <p><b>CloudWatch</b>Logs and container metrics</p>
+      </div>
+    </figure>
   </article>
   <div class="others">
     <article><h3>Shop Manager</h3><p>Offline desktop app for a small shop’s stock, sales, credit and zakat. In development.</p><small>Electron, React, TypeScript, SQLite</small></article>
@@ -153,11 +173,11 @@
 <section class="wrap">
   <div class="head"><h2>Skills</h2></div>
   <dl>
+    <div><dt>Backend</dt><dd>NestJS, Django, Django REST Framework</dd></div>
+    <div><dt>Cloud</dt><dd>AWS ECS, Lambda, SQS, SNS, Glue, CDK, CodePipeline, Docker</dd></div>
+    <div><dt>Databases</dt><dd>PostgreSQL, MySQL, Oracle</dd></div>
     <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python</dd></div>
     <div><dt>Frontend</dt><dd>Angular, IndexedDB</dd></div>
-    <div><dt>Backend</dt><dd>NestJS, Django, Django REST Framework</dd></div>
-    <div><dt>Databases</dt><dd>PostgreSQL, MySQL, Oracle</dd></div>
-    <div><dt>Cloud</dt><dd>AWS ECS, Lambda, SQS, SNS, Glue, CDK, CodePipeline, Docker</dd></div>
     <div><dt>Quality</dt><dd>Jest, Playwright, Pytest, Datadog</dd></div>
   </dl>
 </section>
