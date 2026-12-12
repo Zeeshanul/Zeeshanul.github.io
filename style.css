@@ -68,10 +68,17 @@ section.facts { padding-top: clamp(56px, 7vw, 88px); display: grid; grid-templat
 .jobs li:last-child { padding-bottom: 0; }
 .jobs p { color: var(--soft); }
 
-.projects { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 40px clamp(32px, 5vw, 72px); align-items: stretch; }
-.shot { border-radius: 4px; overflow: hidden; }
-.shot img { width: 100%; height: 100%; object-fit: cover; object-position: 0 0; transition: opacity .2s; }
-.shot:hover img { opacity: .85; }
+.feature { --raised: #f1f3f1; --soft: #4b5453; --accent: #22536f; background: var(--raised); color: #121414; border-radius: 4px; padding: clamp(24px, 4vw, 56px); }
+.feature .story h3 { font-size: clamp(30px, 3.6vw, 50px); line-height: 1.06; letter-spacing: -.035em; }
+.feature .actions { margin-top: 24px; }
+.feature .button { background: #121414; color: #fff; }
+.feature .button:hover { background: var(--accent); }
+.flow.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.feature ul { list-style: none; margin: clamp(36px, 4vw, 56px) 0 0; padding: 24px 0 0; border-top: 1px solid #c3cac8; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 32px; }
+.feature ul li { color: var(--soft); font-size: 16px; }
+.feature ul b { display: block; color: #121414; font-weight: 500; font-size: 18px; }
+.others { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(32px, 5vw, 72px); margin-top: clamp(36px, 4vw, 56px); }
+.others p { color: var(--soft); margin: 6px 0 10px; }
 .list article { padding: 24px 0; border-top: 1px solid var(--line); }
 .list article:first-child { border: 0; padding-top: 0; }
 .list article:last-child { padding-bottom: 0; }
@@ -102,11 +109,11 @@ footer :focus-visible { outline-color: #101414; }
 
 @media (max-width: 960px) {
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-  .panels, .projects, .learning, .story, .head, footer .wrap { grid-template-columns: minmax(0, 1fr); }
+  .panels, .learning, .story, .head, footer .wrap { grid-template-columns: minmax(0, 1fr); }
   section.hero { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 32px; }
   .panels h3 { margin-top: 28px; }
   .early { grid-template-columns: minmax(0, 1fr); }
-  .flow { grid-template-columns: minmax(0, 1fr); }
+  .flow, .flow.four { grid-template-columns: minmax(0, 1fr); }
   .flow li { padding: 0 0 32px 36px; }
   .flow li:last-child { padding-bottom: 0; }
   .flow li::before { top: 8px; }
@@ -122,7 +129,7 @@ footer :focus-visible { outline-color: #101414; }
   .portrait { aspect-ratio: 1; }
   .intro p:not(.actions) { font-size: 17px; }
   .facts b { font-size: 25px; }
-  .jobs li, dl { grid-template-columns: minmax(0, 1fr); }
+  .jobs li, dl, .others, .feature ul { grid-template-columns: minmax(0, 1fr); }
   .jobs li > p:last-child { grid-column: 1; }
   .actions { gap: 8px; }
   .button { padding: 0 14px; }

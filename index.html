@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -114,13 +114,29 @@
 
 <section class="wrap" id="projects">
   <div class="head"><h2>Personal projects</h2></div>
-  <div class="projects">
-    <a class="shot" href="https://zeeshanul.github.io/ayun-harvest-hub/"><img src="images/ayun.jpg" width="1200" height="750" loading="lazy" alt="Ayun Harvest Hub website over a photo of the Chitral valley"></a>
-    <div class="list">
-      <article><h3><a href="https://zeeshanul.github.io/ayun-harvest-hub/">Ayun Harvest Hub</a></h3><p>Website for a farm in Chitral that grows strawberry plants and vegetables. First draft online.</p><small>HTML, CSS, JavaScript</small></article>
-      <article><h3><a href="https://github.com/Zeeshanul/full-stack-app">AWS deployment pipeline</a></h3><p>Containers built and released to ECS through CodePipeline, with the infrastructure written as code.</p><small>AWS CDK, Docker, NestJS, Angular</small></article>
-      <article><h3>Shop Manager</h3><p>Offline desktop app for a small shop’s stock, sales, credit and zakat. In development.</p><small>Electron, React, TypeScript, SQLite</small></article>
+  <article class="feature">
+    <div class="story">
+      <h3>AWS deployment pipeline</h3>
+      <div>
+        <p>Push to GitHub and the new version builds, updates the database and goes live on AWS by itself. The network, database, containers and the pipeline are all defined in AWS CDK.</p>
+        <p class="actions"><a class="button" href="https://github.com/Zeeshanul/full-stack-app">View the code</a></p>
+      </div>
     </div>
+    <ol class="flow four" aria-label="Pipeline stages">
+      <li><b>Source</b><span>A push to main starts the pipeline</span><small>GitHub, CodePipeline</small></li>
+      <li><b>Build</b><span>Packages the API as a Docker image</span><small>CodeBuild, ECR</small></li>
+      <li><b>Migrate</b><span>Updates the database before any new code runs</span><small>CodeBuild, RDS MySQL</small></li>
+      <li><b>Deploy</b><span>Releases the new containers</span><small>ECS Fargate</small></li>
+    </ol>
+    <ul>
+      <li><b>1 to 4 containers</b>scaling on CPU and memory use</li>
+      <li><b>Health checks</b>at the load balancer and in each container</li>
+      <li><b>Credentials</b>kept in Parameter Store, outside the code</li>
+    </ul>
+  </article>
+  <div class="others">
+    <article><h3>Shop Manager</h3><p>Offline desktop app for a small shop’s stock, sales, credit and zakat. In development.</p><small>Electron, React, TypeScript, SQLite</small></article>
+    <article><h3><a href="https://zeeshanul.github.io/ayun-harvest-hub/">Ayun Harvest Hub</a></h3><p>Website for a farm in Chitral that grows strawberry plants and vegetables. First draft online.</p><small>HTML, CSS, JavaScript</small></article>
   </div>
   <div class="early">
     <h3>From university</h3>
