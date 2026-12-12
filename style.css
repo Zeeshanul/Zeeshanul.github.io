@@ -40,7 +40,7 @@ section.facts { padding-top: clamp(56px, 7vw, 88px); display: grid; grid-templat
 .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
 .head p { color: var(--soft); max-width: 32em; }
 
-.case { background: var(--raised); border-radius: 4px; padding: clamp(24px, 4vw, 56px); }
+.case { margin-top: 20px; background: var(--raised); border-radius: 4px; padding: clamp(24px, 4vw, 56px); }
 .story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px 48px; }
 .story h3 { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; letter-spacing: -.025em; }
 .story p { color: var(--soft); }
@@ -54,7 +54,7 @@ section.facts { padding-top: clamp(56px, 7vw, 88px); display: grid; grid-templat
 .flow span { color: var(--soft); font-size: 15px; line-height: 1.45; }
 .flow small { margin-top: 6px; }
 
-.panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
+.panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .panels article { background: var(--raised); border-radius: 4px; padding: clamp(24px, 4vw, 56px); display: flex; flex-direction: column; }
 .result { font-size: clamp(40px, 4.4vw, 60px); line-height: 1.1; letter-spacing: -.045em; white-space: nowrap; }
 .result b { font-weight: 500; }
@@ -95,7 +95,7 @@ section.facts { padding-top: clamp(56px, 7vw, 88px); display: grid; grid-templat
 .early { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 32px; margin-top: clamp(40px, 5vw, 64px); border-top: 1px solid var(--line); padding-top: 28px; }
 .early.six h3 { grid-row: span 2; }
 .early.six { gap: 32px; }
-.case ul { list-style: none; margin: clamp(36px, 4vw, 56px) 0 0; padding: 24px 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 32px; }
+.case ul { list-style: none; margin: 32px 0 0; padding: 24px 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 32px; }
 .case ul li { color: var(--soft); font-size: 16px; }
 .case ul b { display: block; color: var(--text); font-weight: 500; font-size: 18px; margin-bottom: 4px; }
 .early p { color: var(--soft); font-size: 16px; }
