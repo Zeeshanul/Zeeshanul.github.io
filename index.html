@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -46,15 +46,14 @@
 
   <article class="case">
     <div class="story">
-      <h3>Point of sale that survives an outage</h3>
-      <p>I built the offline mode of the till, so a shop can keep serving customers when its connection drops. I also designed the events that keep the sales and inventory services consistent with each other.</p>
+      <h3>MyFatoorah payments</h3>
+      <p>Integrated the MyFatoorah payment gateway across the Angular app and the NestJS services, from setting up a merchant to confirming each payment. When a customer pays, the invoice updates itself.</p>
     </div>
-    <ol class="flow" aria-label="How a sale travels through the system">
-      <li><b>Till</b><span>The cashier completes a sale</span><small>Angular</small></li>
-      <li class="gap"><b>Local store</b><span>Holds sales until the connection returns</span><small>Dexie, IndexedDB</small></li>
-      <li><b>Sales service</b><span>Records the invoice and payment</span><small>NestJS, SQL</small></li>
-      <li><b>Events</b><span>Announce what changed</span><small>SNS, SQS</small></li>
-      <li><b>Inventory service</b><span>Brings stock up to date</span><small>Event consumer</small></li>
+    <ol class="flow four" aria-label="How an online payment is confirmed">
+      <li><b>Checkout</b><span>The shop’s customer chooses to pay online</span><small>Angular, NestJS</small></li>
+      <li><b>Payment</b><span>MyFatoorah takes the payment securely</span><small>MyFatoorah API</small></li>
+      <li><b>Webhook</b><span>The result arrives and its signature is verified</span><small>NestJS</small></li>
+      <li><b>Invoice</b><span>Payment and invoice status update in real time</span><small>NestJS, SQL</small></li>
     </ol>
   </article>
 
@@ -62,24 +61,30 @@
     <article>
       <p class="result"><s>30 s</s><span class="sr"> down to </span><b>&lt;3 s</b></p>
       <p class="label">to create a till layout</p>
-      <h3>Layouts migration</h3>
-      <p>Led the move of 22,000+ till layouts to a new module, end to end, with no downtime.</p>
+      <h3>Layouts, rebuilt and migrated</h3>
+      <ul>
+        <li><b>Rebuild</b>New data model, APIs and Angular screens for arranging products on the till.</li>
+        <li><b>Migration</b>Moved 22,000+ existing layouts in batches, with no downtime.</li>
+      </ul>
       <small>Angular, NestJS, SQL</small>
     </article>
     <article>
-      <p class="result"><s>3 s</s><span class="sr"> down to </span><b>&lt;1 s</b></p>
-      <p class="label">95th percentile API latency</p>
-      <h3>API performance</h3>
-      <p>Traced slow requests in Datadog, found the bottlenecks and removed them.</p>
-      <small>Datadog, NestJS</small>
-    </article>
-    <article>
       <p class="result"><b>12,000+</b></p>
-      <p class="label">users moved with no downtime</p>
-      <h3>Cash management rewrite</h3>
-      <p>Led the rewrite of how shops open, count and close registers, replacing legacy Lambda code.</p>
-      <small>NestJS, AWS Lambda</small>
+      <p class="label">users migrated with no downtime</p>
+      <h3>Cash management, rewritten</h3>
+      <ul>
+        <li><b>Rewrite</b>Led the move from legacy JavaScript on AWS Lambda to NestJS, covering registers, shifts and reports.</li>
+        <li><b>Migration</b>Started with small groups, checked the data, then moved customers in larger batches.</li>
+      </ul>
+      <small>NestJS, AWS Lambda, SQL</small>
     </article>
+  </div>
+
+  <div class="early">
+    <h3>Also at Rewaa</h3>
+    <p><b>Offline point of sale</b>Tills keep selling when the connection drops, using Dexie and IndexedDB in Angular.</p>
+    <p><b>API performance</b>Cut 95th percentile latency from 3 s to under 1 s by tracing bottlenecks in Datadog.</p>
+    <p><b>Event-driven sync</b>Designed the events that keep the sales and inventory services consistent.</p>
   </div>
 </section>
 
